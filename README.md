@@ -32,7 +32,7 @@ proyecto-final-devops/
 │   └── server.c               # Micro-servidor HTTP en C (POSIX)
 ├── Dockerfile                 # Multi-stage build (GCC -> Alpine)
 ├── docker-compose.yml         # Stack completo (App + Observabilidad)
-├── .env.example               # Plantilla de variables de entorno
+├── .env                       # Plantilla de variables de entorno
 └── .gitignore
 ```
 
